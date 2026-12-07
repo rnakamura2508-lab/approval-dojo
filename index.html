@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>承認判断クイズ</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- 画面の骨組み：上に進捗、中央に問題カード、下に回答ボタン -->
+<div class="app">
+  <header class="top">
+    <div class="meta"><span id="cat"></span><b id="num"></b></div>
+    <div class="bar"><i id="prog"></i></div>
+  </header>
+  <main class="scroll" id="main"></main>
+  <footer class="foot" id="foot"></footer>
+</div>
+<!-- 答えると下から出る解説シートと、その後ろの暗い幕 -->
+<div class="veil" id="veil"></div>
+<section class="sheet" id="sheet" aria-live="polite"></section>
+
+<!-- file:// で開いても動くよう、モジュールではなく普通の script で順に読む -->
+<script src="data/questions.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
